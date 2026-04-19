@@ -14,5 +14,6 @@ router.use('/coupons',       require('./coupon.routes'));
 router.use('/contact',       require('./contact.routes'));
 router.use('/testimonials',  require('./testimonial.routes'));
 router.use("/admin", require("./admin.routes"));
+router.use("/chat", require("./chat.routes"));
 
 module.exports = router;

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import { enrollmentService } from "../services/enrollment.service";
+import CourseAssistantPanel from "../components/ai/CourseAssistantPanel";
 
 type Course = {
   _id: string;
@@ -201,6 +202,8 @@ export default function CoursePDFPage() {
       <div className="bg-white rounded-2xl border border-gray-100 overflow-hidden">
         <iframe src={pdfSrc} title={course.title} className="w-full h-[80vh]" />
       </div>
+
+      <CourseAssistantPanel courseId={course._id} />
     </div>
   );
 }
